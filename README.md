@@ -1,2 +1,2 @@
 # lw-networks-licenses
-LINKWAVE NETWORKS APP
+LW APP FOR NETWORKS
